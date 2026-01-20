@@ -1,0 +1,60 @@
+{
+  "month": "January",
+  "year": 2024,
+  "bookings": [
+    {
+      "id": 1,
+      "bookingCode": "BK-001-2024",
+      "userName": "john_doe",
+      "roomName": "Meeting Room A",
+      "checkIn": "2024-01-20",
+      "checkOut": "2024-01-21",
+      "status": "completed",
+      "totalPrice": 500000,
+      "bookingDate": "2024-01-15"
+    },
+    {
+      "id": 5,
+      "bookingCode": "BK-005-2024",
+      "userName": "john_doe",
+      "roomName": "Training Room D",
+      "checkIn": "2024-01-25",
+      "checkOut": "2024-01-26",
+      "status": "cancelled",
+      "totalPrice": 750000,
+      "bookingDate": "2024-01-10"
+    }
+  ],
+  "summary": [
+    {
+      "roomName": "Event Space C",
+      "totalHours": 0,
+      "totalBookings": 0
+    },
+    {
+      "roomName": "Training Room D",
+      "totalHours": 0,
+      "totalBookings": 1
+    },
+    {
+      "roomName": "Executive Lounge E",
+      "totalHours": 0,
+      "totalBookings": 0
+    },
+    {
+      "roomName": "Board Room F",
+      "totalHours": 0,
+      "totalBookings": 0
+    },
+    {
+      "roomName": "Meeting Room A",
+      "totalHours": 0,
+      "totalBookings": 1
+    },
+    {
+      "roomName": "Conference Room B",
+      "totalHours": 0,
+      "totalBookings": 0
+    }
+  ]
+}

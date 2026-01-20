@@ -1,0 +1,4 @@
+{
+  "URL": "localhost:8080",
+  "DATABASE_PATH": "./database/iti_doorz.db"
+}

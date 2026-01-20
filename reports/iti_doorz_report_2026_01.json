@@ -1,0 +1,49 @@
+{
+  "month": "January",
+  "year": 2026,
+  "bookings": [
+    {
+      "id": 8,
+      "bookingCode": "BK03935032BYRUUW",
+      "userName": "admin1",
+      "roomName": "Board Room F",
+      "checkIn": "2026-01-20 22:22:00",
+      "checkOut": "2026-01-21 22:22:00",
+      "status": "confirmed",
+      "totalPrice": 800000,
+      "bookingDate": "2026-01-20"
+    }
+  ],
+  "summary": [
+    {
+      "roomName": "Meeting Room A",
+      "totalHours": 0,
+      "totalBookings": 0
+    },
+    {
+      "roomName": "Conference Room B",
+      "totalHours": 0,
+      "totalBookings": 0
+    },
+    {
+      "roomName": "Event Space C",
+      "totalHours": 0,
+      "totalBookings": 0
+    },
+    {
+      "roomName": "Training Room D",
+      "totalHours": 0,
+      "totalBookings": 0
+    },
+    {
+      "roomName": "Executive Lounge E",
+      "totalHours": 0,
+      "totalBookings": 0
+    },
+    {
+      "roomName": "Board Room F",
+      "totalHours": 24,
+      "totalBookings": 1
+    }
+  ]
+}
